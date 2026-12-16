@@ -27,7 +27,7 @@ Zendesk 메시징 SDK를 모바일 애플리케이션에 통합하기 위한 Flu
 
 | 플랫폼 | 최소 버전 |
 |---|---|
-| iOS | 14.0 |
+| iOS | 16.0 |
 | Android | API 21 (minSdk) |
 | Dart | 3.6.0 |
 | Flutter | 3.27.0 |
@@ -57,10 +57,10 @@ allprojects {
 
 ### iOS 설정
 
-`ios/Podfile`을 업데이트하여 iOS 14.0을 타겟으로 합니다:
+`ios/Podfile`을 업데이트하여 iOS 16.0을 타겟으로 합니다:
 
 ```ruby
-platform :ios, '14.0'
+platform :ios, '16.0'
 ```
 
 그런 다음 실행합니다:

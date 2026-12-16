@@ -1,46 +1,46 @@
 PODS:
   - Flutter (1.0.0)
-  - Zendesk (3.17.0):
-    - ZendeskSDKConversationKit (~> 14.1.0)
-    - ZendeskSDKCoreUtilities (~> 8.1.0)
-  - zendesk_messaging (3.5.0):
+  - Zendesk (3.20.0):
+    - ZendeskSDKConversationKit (~> 15.2.0)
+    - ZendeskSDKCoreUtilities (~> 8.3.0)
+  - zendesk_messaging (3.7.1):
     - Flutter
-    - ZendeskSDKMessaging (= 2.39.0)
-  - ZendeskSDKAnalyticsKit (0.4.0):
-    - ZendeskSDKCoreUtilities (~> 8.1.0)
-    - ZendeskSDKHTTPClient (~> 0.21.0)
-    - ZendeskSDKLogger (~> 0.11.0)
-    - ZendeskSDKStorage (~> 1.6.0)
-  - ZendeskSDKConversationKit (14.1.0):
-    - ZendeskSDKCoreUtilities (~> 8.1.0)
-    - ZendeskSDKFayeClient (~> 1.16.0)
-    - ZendeskSDKHTTPClient (~> 0.21.0)
-    - ZendeskSDKStorage (~> 1.6.0)
-  - ZendeskSDKCoreUtilities (8.1.0)
-  - ZendeskSDKFayeClient (1.16.0):
-    - ZendeskSDKLogger (~> 0.11.0)
-    - ZendeskSDKSocketClient (~> 1.14.0)
-  - ZendeskSDKGuideKit (2.10.0):
-    - ZendeskSDKCoreUtilities (~> 8.1.0)
-    - ZendeskSDKHTTPClient (~> 0.21.0)
-    - ZendeskSDKLogger (~> 0.11.0)
-    - ZendeskSDKStorage (~> 1.6.0)
-  - ZendeskSDKHTTPClient (0.21.0):
-    - ZendeskSDKLogger (~> 0.11.0)
-  - ZendeskSDKLogger (0.11.0)
-  - ZendeskSDKMessaging (2.39.0):
-    - Zendesk (~> 3.17.0)
-    - ZendeskSDKAnalyticsKit (~> 0.4.0)
-    - ZendeskSDKConversationKit (~> 14.1.0)
-    - ZendeskSDKCoreUtilities (~> 8.1.0)
-    - ZendeskSDKGuideKit (~> 2.10.0)
-    - ZendeskSDKUIComponents (~> 14.4.0)
-  - ZendeskSDKSocketClient (1.14.0):
-    - ZendeskSDKLogger (~> 0.11.0)
-  - ZendeskSDKStorage (1.6.0):
-    - ZendeskSDKLogger (~> 0.11.0)
-  - ZendeskSDKUIComponents (14.4.0):
-    - ZendeskSDKCoreUtilities (~> 8.1.0)
+    - ZendeskSDKMessaging (= 2.42.0)
+  - ZendeskSDKAnalyticsKit (1.2.0):
+    - ZendeskSDKCoreUtilities (~> 8.3.0)
+    - ZendeskSDKHTTPClient (~> 0.23.0)
+    - ZendeskSDKLogger (~> 0.13.0)
+    - ZendeskSDKStorage (~> 1.8.0)
+  - ZendeskSDKConversationKit (15.2.0):
+    - ZendeskSDKCoreUtilities (~> 8.3.0)
+    - ZendeskSDKFayeClient (~> 1.18.0)
+    - ZendeskSDKHTTPClient (~> 0.23.0)
+    - ZendeskSDKStorage (~> 1.8.0)
+  - ZendeskSDKCoreUtilities (8.3.0)
+  - ZendeskSDKFayeClient (1.18.0):
+    - ZendeskSDKLogger (~> 0.13.0)
+    - ZendeskSDKSocketClient (~> 1.16.0)
+  - ZendeskSDKGuideKit (2.13.0):
+    - ZendeskSDKCoreUtilities (~> 8.3.0)
+    - ZendeskSDKHTTPClient (~> 0.23.0)
+    - ZendeskSDKLogger (~> 0.13.0)
+    - ZendeskSDKStorage (~> 1.8.0)
+  - ZendeskSDKHTTPClient (0.23.0):
+    - ZendeskSDKLogger (~> 0.13.0)
+  - ZendeskSDKLogger (0.13.0)
+  - ZendeskSDKMessaging (2.42.0):
+    - Zendesk (~> 3.20.0)
+    - ZendeskSDKAnalyticsKit (~> 1.2.0)
+    - ZendeskSDKConversationKit (~> 15.2.0)
+    - ZendeskSDKCoreUtilities (~> 8.3.0)
+    - ZendeskSDKGuideKit (~> 2.13.0)
+    - ZendeskSDKUIComponents (~> 15.2.0)
+  - ZendeskSDKSocketClient (1.16.0):
+    - ZendeskSDKLogger (~> 0.13.0)
+  - ZendeskSDKStorage (1.8.0):
+    - ZendeskSDKLogger (~> 0.13.0)
+  - ZendeskSDKUIComponents (15.2.0):
+    - ZendeskSDKCoreUtilities (~> 8.3.0)
 
 DEPENDENCIES:
   - Flutter (from `Flutter`)
@@ -69,20 +69,20 @@ EXTERNAL SOURCES:
 
 SPEC CHECKSUMS:
   Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
-  Zendesk: 6e47be514153a92a32208e0de936c72632ee8501
-  zendesk_messaging: 990984fb6f85348939b8fee08e1b02be3e69b023
-  ZendeskSDKAnalyticsKit: 7e07a15490cafaa0ab0c2be45520f28a55860fce
-  ZendeskSDKConversationKit: dc2b21143764da9ca470088f40969857ed59e8f0
-  ZendeskSDKCoreUtilities: 3f284021289b359cbeba9bdf370478c4abcaf828
-  ZendeskSDKFayeClient: 6dc6079f53973e59cf36b0709eab8f3f5e205ab8
-  ZendeskSDKGuideKit: de5dd48325ef8fcdf79e72e38a7c187d1acfebd5
-  ZendeskSDKHTTPClient: d375ccb61bd4129bbe90da9163f27792a72a6850
-  ZendeskSDKLogger: aff150c8ce1558dc2ba464dc42d420d14c9b1369
-  ZendeskSDKMessaging: 2726478328015b2608e3191c664960200d7e6779
-  ZendeskSDKSocketClient: d5ebf448f6418acf0e3cd85cd5d255fc6ce7ddff
-  ZendeskSDKStorage: e716e1cc0e55dbac450d6cc914e5fd73be9bba36
-  ZendeskSDKUIComponents: 6298107d4d88fb581446f06c169a004f14277c68
+  Zendesk: 62135424ea6d32d4d0add8d3b441f6ef396cec29
+  zendesk_messaging: 1e850fc105dcae275b283c3a95a0b03cdc132c6f
+  ZendeskSDKAnalyticsKit: 6f5ac65dedc179e8e1452270966062398c1f00a4
+  ZendeskSDKConversationKit: 35e789e6d8bdef0e1c89e6db52e750d1c6665230
+  ZendeskSDKCoreUtilities: 412d7694816bb62334c9413f5283b82b79e5a59a
+  ZendeskSDKFayeClient: 482e5a36a785ad7f847bb277c52d899005feba77
+  ZendeskSDKGuideKit: 58ebb8edd4b73d24f8091d230a49d95e32fb1184
+  ZendeskSDKHTTPClient: 910f6d4ac3b17b6e63e482b268763571acfd58ae
+  ZendeskSDKLogger: 43e3e52cc93aabadc58e05cbc5fcefc92dbaa5ac
+  ZendeskSDKMessaging: 9e03825963dbbf7bd2c9e1b85551b6be53c295cd
+  ZendeskSDKSocketClient: 0582976ce3b631180bacbe9296b9b5cbd964ddd3
+  ZendeskSDKStorage: ab76da2fca94c8602fcafdac508ffd13e130fee7
+  ZendeskSDKUIComponents: 61bfa75fb419f38e4b3f78c0ba2abfa54c593625
 
-PODFILE CHECKSUM: 775997f741c536251164e3eacf6e34abf2eb7a17
+PODFILE CHECKSUM: ae273562e2241d2b1bd4b6d2d349a48b8fe1a2a7
 
-COCOAPODS: 1.17.0
+COCOAPODS: 1.16.2

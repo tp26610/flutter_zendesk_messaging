@@ -6,8 +6,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 A Flutter plugin for integrating Zendesk Messaging SDK into mobile applications. This is a federated plugin with platform-specific implementations for Android (Kotlin) and iOS (Swift).
 
-**Current Version**: 3.7.0
-**SDK Versions**: Android 2.40.0, iOS 2.39.0
+**Current Version**: 3.7.1
+**SDK Versions**: Android 2.40.0, iOS 2.42.0
 
 ## Development Commands
 
@@ -104,7 +104,7 @@ Both `unreadMessagesCountStream` (legacy) and `eventStream` (new) are maintained
 
 | Platform | Minimum Version |
 |----------|----------------|
-| iOS | 14.0 |
+| iOS | 16.0 |
 | Android | API 21 (minSdk) |
 | Dart | 3.6.0 |
 | Flutter | 3.27.0 |
@@ -120,5 +120,5 @@ maven { url 'https://zendesk.jfrog.io/artifactory/repo' }
 
 Set platform in `ios/Podfile`:
 ```ruby
-platform :ios, '14.0'
+platform :ios, '16.0'
 ```

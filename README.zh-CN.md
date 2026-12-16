@@ -27,7 +27,7 @@ Flutter 插件，用于将 Zendesk Messaging SDK 集成到您的移动应用程�
 
 | 平台 | 最低版本 |
 |------|----------|
-| iOS | 14.0 |
+| iOS | 16.0 |
 | Android | API 21 (minSdk) |
 | Dart | 3.6.0 |
 | Flutter | 3.27.0 |
@@ -57,10 +57,10 @@ allprojects {
 
 ### iOS 配置
 
-更新 `ios/Podfile` 以指定 iOS 14.0：
+更新 `ios/Podfile` 以指定 iOS 16.0：
 
 ```ruby
-platform :ios, '14.0'
+platform :ios, '16.0'
 ```
 
 然后运行：
@@ -587,7 +587,7 @@ environment:
 
 2. 更新 iOS Podfile：
 ```ruby
-platform :ios, '14.0'
+platform :ios, '16.0'
 ```
 
 3. 更新事件处理（可选但推荐）：
@@ -611,7 +611,7 @@ ZendeskMessaging.eventStream.listen((event) {
 
 确保您的 Podfile 有正确的平台版本：
 ```ruby
-platform :ios, '14.0'
+platform :ios, '16.0'
 ```
 
 然后运行：

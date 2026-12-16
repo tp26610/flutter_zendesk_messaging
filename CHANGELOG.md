@@ -1,3 +1,29 @@
+## Unreleased
+
+### Breaking Changes
+
+- **iOS minimum version**: 14.0 -> 16.0. `ZendeskSDKMessaging` 2.40.0 and later
+  require iOS 16, for CocoaPods and Swift Package Manager alike. Raise your app's
+  iOS deployment target (and `platform :ios` in the `Podfile`) to 16.0.
+
+### Dependencies
+
+- **iOS**: Update `ZendeskSDKMessaging` from 2.39.0 to 2.42.0 (CocoaPods and
+  Swift Package Manager).
+- **iOS (Swift Package Manager)**: Drop the pins on Zendesk's eleven sibling
+  packages added in 3.7.1. They existed to hold the iOS 14 minimum. With iOS 16,
+  the SDK's own requirements resolve to the same versions CocoaPods installs.
+
+### Bug Fixes
+
+- **iOS**: Forward Zendesk events to Flutter on the main thread. The SDK can
+  call its event observer from a background thread, and Flutter platform
+  channels must be used from the main thread.
+- **iOS**: Handle the push notification tap callback on the main thread,
+  where the chat is presented and the result is returned to Flutter.
+- **iOS**: Stop logging the channel key, conversation IDs, conversation tags
+  and custom conversation fields.
+
 ## 3.7.1
 
 ### Bug Fixes

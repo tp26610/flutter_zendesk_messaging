@@ -26,7 +26,6 @@ public class ZendeskMessaging: NSObject {
     }
 
     func initialize(channelKey: String, flutterResult: @escaping FlutterResult) {
-        print("\(self.TAG) - Channel Key - \(channelKey)\n")
         Zendesk.initialize(withChannelKey: channelKey, messagingFactory: DefaultMessagingFactory()) { result in
             DispatchQueue.main.async {
                 if case let .failure(error) = result {
@@ -131,7 +130,7 @@ public class ZendeskMessaging: NSObject {
             }
             flutterResult(nil)
         }
-        print("\(self.TAG) - showConversation: \(conversationId)")
+        print("\(self.TAG) - showConversation")
     }
 
     func showConversationList(rootViewController: UIViewController?, flutterResult: @escaping FlutterResult) {
@@ -210,7 +209,7 @@ public class ZendeskMessaging: NSObject {
 
     func setConversationTags(tags: [String]) {
         Zendesk.instance?.messaging?.setConversationTags(tags)
-        print("\(self.TAG) - setConversationTags: \(tags)")
+        print("\(self.TAG) - setConversationTags")
     }
 
     func clearConversationTags() {
@@ -299,9 +298,13 @@ public class ZendeskMessaging: NSObject {
     }
 
     func listenMessageCountChanged() {
-        Zendesk.instance?.addEventObserver(self, { event in
-            self.handleZendeskEvent(event: event)
-        })
+        // The SDK may call observers off the main thread, and Flutter platform
+        // channels must be used from the main thread.
+        Zendesk.instance?.addEventObserver(self) { [weak self] event in
+            DispatchQueue.main.async {
+                self?.handleZendeskEvent(event: event)
+            }
+        }
         print("\(self.TAG) - listenMessageCountChanged - Event observer added")
     }
 
@@ -427,7 +430,7 @@ public class ZendeskMessaging: NSObject {
 
     func setConversationFields(fields: [String: String]) {
         Zendesk.instance?.messaging?.setConversationFields(fields)
-        print("\(self.TAG) - setConversationFields: \(fields)")
+        print("\(self.TAG) - setConversationFields")
     }
 
     func clearConversationFields() {
@@ -541,13 +544,15 @@ public class ZendeskMessaging: NSObject {
         let responsibility = PushNotifications.shouldBeDisplayed(userInfo)
         if responsibility == .messagingShouldDisplay {
             PushNotifications.handleTap(userInfo) { [weak self] viewController in
-                guard let self = self else {
-                    completion(false)
-                    return
-                }
-                if let vc = viewController, let rootVC = rootViewController {
-                    let navController = MessagingNavigationController(rootViewController: vc)
-                    DispatchQueue.main.async {
+                // The SDK does not document which thread calls this. Building the
+                // view controller and answering Flutter both need the main thread.
+                DispatchQueue.main.async {
+                    guard let self = self else {
+                        completion(false)
+                        return
+                    }
+                    if let vc = viewController, let rootVC = rootViewController {
+                        let navController = MessagingNavigationController(rootViewController: vc)
                         if let presentedVC = rootVC.presentedViewController {
                             presentedVC.dismiss(animated: true) {
                                 rootVC.present(navController, animated: true, completion: nil)
@@ -556,11 +561,11 @@ public class ZendeskMessaging: NSObject {
                             rootVC.present(navController, animated: true, completion: nil)
                         }
                         completion(true)
+                        print("\(self.TAG) - handleNotificationTap: opened messaging")
+                    } else {
+                        print("\(self.TAG) - handleNotificationTap: viewController is nil (app may have been killed)")
+                        completion(false)
                     }
-                    print("\(self.TAG) - handleNotificationTap: opened messaging")
-                } else {
-                    print("\(self.TAG) - handleNotificationTap: viewController is nil (app may have been killed)")
-                    completion(false)
                 }
             }
         } else {

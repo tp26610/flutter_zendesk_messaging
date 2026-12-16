@@ -27,7 +27,7 @@ Um plugin Flutter para integrar o SDK de Mensagens da Zendesk em seus aplicativo
 
 | Plataforma | Versão Mínima   |
 |------------|-----------------|
-| iOS        | 14.0            |
+| iOS        | 16.0            |
 | Android    | API 21 (minSdk) |
 | Dart       | 3.6.0           |
 | Flutter    | 3.27.0          |
@@ -57,10 +57,10 @@ allprojects {
 
 ### Configuração do iOS
 
-Atualize seu `ios/Podfile` para o iOS 14.0:
+Atualize seu `ios/Podfile` para o iOS 16.0:
 
 ```ruby
-platform :ios, '14.0'
+platform :ios, '16.0'
 ```
 
 Em seguida, execute:
